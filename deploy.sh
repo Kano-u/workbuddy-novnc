@@ -167,7 +167,7 @@ cleanup_display() {
     fi
     rm -f "$lock"
   fi
-  [ -S "$sock" ] && rm -f "$sock"
+  rm -f "$sock"
 }
 
 start_all() {
