@@ -1,0 +1,9 @@
+.web/
+.xvfb.log
+.jwm.log
+.x11vnc.log
+.websockify.log
+.jwmrc
+.vncpass
+*.pid
+__pycache__/
